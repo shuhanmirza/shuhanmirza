@@ -38,13 +38,9 @@ I also build systems around digital identity and privacy-enhancing technologies,
 <!--START_SECTION:waka-->
 
 ```txt
-From: 24 October 2026 - To: 31 October 2026
+From: 23 November 2026 - To: 30 November 2026
 
-TeX              14 mins               █████████████████████▒░░░   85.26 %
-Java             1 min                 ██▒░░░░░░░░░░░░░░░░░░░░░░   09.98 %
-Other            0 secs                █░░░░░░░░░░░░░░░░░░░░░░░░   04.08 %
-IDEA_MODULE      0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 %
-GitIgnore file   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.29 %
+Git Config   1 min                 █████████████████████████   100.00 %
 ```
 
 <!--END_SECTION:waka-->
