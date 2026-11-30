@@ -32,16 +32,7 @@ I also build systems around digital identity and privacy-enhancing technologies,
 
 <img src="https://img.shields.io/badge/Blockchain-424242?style=for-the-badge&&logoColor=FFFFFF">![badge-hlf][hyperledger-fabric-badge]
 
----
-## Wakatime Stats
 
-<!--START_SECTION:waka-->
-
-```txt
-From: 23 November 2026 - To: 30 November 2026
-
-Git Config   1 min                 █████████████████████████   100.00 %
-```
 
 <!--END_SECTION:waka-->
 
